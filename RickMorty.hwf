@@ -53,8 +53,8 @@
       <set_logfile>N</set_logfile>
       <wait_until_finished>Y</wait_until_finished>
       <parallel>N</parallel>
-      <xloc>576</xloc>
-      <yloc>176</yloc>
+      <xloc>544</xloc>
+      <yloc>192</yloc>
       <attributes_hac/>
     </action>
     <action>
@@ -96,7 +96,6 @@
       <logfile_add_repetition>N</logfile_add_repetition>
       <logfile_add_time>N</logfile_add_time>
       <logfile_appended>Y</logfile_appended>
-      <logfile_base/>
       <logfile_enabled>N</logfile_enabled>
       <logfile_extension>log</logfile_extension>
       <logfile_update_interval>5000</logfile_update_interval>
@@ -104,7 +103,6 @@
 </parameters>
       <run_configuration>local</run_configuration>
       <variable_name>URL_ATUAL</variable_name>
-      <variable_value/>
       <parallel>N</parallel>
       <xloc>752</xloc>
       <yloc>304</yloc>
