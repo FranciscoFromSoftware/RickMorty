@@ -5,6 +5,12 @@
   "enforcingExecutionInHome" : true,
   "parentProjectName" : "Brasil_Politicos",
   "config" : {
-    "variables" : [ ]
+    "variables" : [ {
+      "name" : "URL_RICKMORTY_EPISODIOS",
+      "value" : "https://rickandmortyapi.com/api/episode"
+    }, {
+      "name" : "URL_RICKMORTY_LOCAIS",
+      "value" : "https://rickandmortyapi.com/api/location"
+    } ]
   }
 }
