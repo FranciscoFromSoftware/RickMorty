@@ -36,7 +36,7 @@
       <description/>
       <type>SIMPLE_EVAL</type>
       <attributes/>
-      <comparevalue/>
+      <comparevalue>null</comparevalue>
       <fieldname/>
       <fieldtype>string</fieldtype>
       <mask/>
@@ -63,8 +63,6 @@
       <create_parent_folder>N</create_parent_folder>
       <exec_per_row>N</exec_per_row>
       <filename>${PROJECT_HOME}/RickMorty.hwf</filename>
-      <logext/>
-      <logfile/>
       <loglevel>Nothing</loglevel>
       <parameters>
         <pass_all_parameters>Y</pass_all_parameters>
